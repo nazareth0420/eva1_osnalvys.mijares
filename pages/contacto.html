@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - NEXARA</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="logo"><span>NEX</span>ARA</div>
+
+    <nav>
+      <ul class="nav">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <button id="toggleTheme">🌙</button>
+      <button id="menuToggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="contact-hero">
+
+  <div class="contact-wrapper">
+
+    <!-- FORMULARIO -->
+    <div class="contact-card">
+
+      <h2>Hablemos de tu proyecto 🚀</h2>
+      <p>Completa el formulario y nuestro equipo te contactará en menos de 24 horas.</p>
+
+      <form id="form">
+
+        <div class="input-group">
+          <input type="text" id="nombre" required>
+          <label>Nombre completo</label>
+        </div>
+
+        <div class="input-group">
+          <select id="servicio">
+            <option>Consultoría Digital</option>
+            <option>Multiexperiencia</option>
+            <option>Ecosistemas</option>
+            <option>Low-Code</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <textarea id="mensaje" required></textarea>
+          <label>Cuéntanos sobre tu proyecto</label>
+        </div>
+
+        <button class="btn-submit">Enviar solicitud</button>
+
+      </form>
+
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-side">
+
+      <h3>Contacto directo</h3>
+
+      <div class="info-item">
+        <span>📍</span>
+        <p>Av. Providencia 1234, Oficina 601<br>Santiago, Chile</p>
+      </div>
+
+      <div class="info-item">
+        <span>📞</span>
+        <p>+56 2 1234 5678</p>
+      </div>
+
+      <div class="info-item">
+        <span>✉️</span>
+        <p>info@nexara.cl</p>
+      </div>
+
+      <div class="info-item">
+        <span>🌐</span>
+        <p>www.nexara.cl</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 NEXARA - Ingeniería Digital</p>
+</footer>
+
+<script defer src="../js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,475 @@
+/* =========================
+   VARIABLES (COLORES PRO)
+========================= */
+:root {
+  --primary: #0f172a;
+  --secondary: #3b82f6;
+  --accent: #06b6d4;
+  --bg: #f8fafc;
+  --text: #0f172a;
+  --card: #ffffff;
+}
+
+body.dark {
+  --bg: #0b1120;
+  --text: #f1f5f9;
+  --card: #1e293b;
+}
+
+/* =========================
+   BASE
+========================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* =========================
+   HEADER PRO
+========================= */
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  color: white;
+  z-index: 1000;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+/* Hover elegante */
+.nav a::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: var(--secondary);
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* BOTONES */
+.actions button {
+  background: var(--secondary);
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* BOTÓN PRO */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: linear-gradient(45deg, #3b82f6, #06b6d4);
+  padding: 12px 25px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   SERVICIOS
+========================= */
+.servicios {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   CONTACTO PRO
+========================= */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 50px;
+}
+
+.contact-box {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+input, textarea, select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--secondary);
+  outline: none;
+}
+
+/* INFO */
+.contact-info {
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  color: white;
+  margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .nav {
+    flex-direction: column;
+    background: var(--primary);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    display: none;
+    padding: 20px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================
+   CONTACTO PREMIUM
+========================= */
+
+.contact-hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1100px;
+  width: 100%;
+  gap: 40px;
+}
+
+/* CARD FORM */
+.contact-card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+.contact-card h2 {
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* INPUTS MODERNOS */
+.input-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group label {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  font-size: 14px;
+  color: #777;
+  transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group textarea:focus + label {
+  top: -10px;
+  font-size: 12px;
+  color: #3b82f6;
+}
+
+/* BOTÓN PRO */
+.btn-submit {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background: linear-gradient(45deg, #3b82f6, #06b6d4);
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  transform: scale(1.03);
+}
+
+/* INFO LATERAL */
+.contact-side {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.info-item span {
+  font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   FIX DARK MODE CONTACTO
+========================= */
+
+body.dark .contact-card {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+body.dark .contact-card h2,
+body.dark .contact-card p {
+  color: #f1f5f9;
+}
+
+/* Inputs en modo oscuro */
+body.dark .input-group input,
+body.dark .input-group textarea,
+body.dark .input-group select {
+  background: transparent;
+  color: #f1f5f9;
+  border-bottom: 2px solid #475569;
+}
+
+/* Labels */
+body.dark .input-group label {
+  color: #cbd5f5;
+}
+
+/* Info lateral */
+body.dark .contact-side {
+  color: #f1f5f9;
+}
+
+/* =========================
+   EFECTO GLASS DARK MODE
+========================= */
+
+body.dark .contact-card {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+/* =========================
+   MODAL PRO
+========================= */
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+}
+
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+body.dark .modal-content {
+  background: #1e293b;
+  color: white;
+}
+
+/* =========================
+   NOSOTROS PRO
+========================= */
+
+.nosotros-hero {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.nosotros-hero h1 {
+  font-size: 2.5rem;
+}
+
+.nosotros-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 30px;
+  padding: 50px;
+}
+
+.nosotros-card {
+  background: var(--card);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.nosotros-card:hover {
+  transform: translateY(-10px);
+}
+
+.nosotros-card ul {
+  padding-left: 20px;
+}
+
+/* DARK MODE */
+body.dark .nosotros-card {
+  background: #1e293b;
+  color: white;
+}
